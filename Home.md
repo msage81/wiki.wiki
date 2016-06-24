@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+[Intellij Shortcuts](intellij-shortcuts)
