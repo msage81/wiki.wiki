@@ -1,1 +1,1 @@
-&#8984;-Delete => Delete Line
+Print this out: https://resources.jetbrains.com/assets/products/intellij-idea/IntelliJIDEA_ReferenceCard_mac.pdf
