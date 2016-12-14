@@ -1,3 +1,4 @@
+[scala.org](http://docs.scala-lang.org/index.html)
 [Futures](scala-futures)
 
 Collections
