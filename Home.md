@@ -6,4 +6,6 @@
 
 [CSS](css)
 
+[JavaScript](javascript)
+
 
